@@ -1,0 +1,26 @@
+class Car extends Engine
+-> Błędna, lepiej:
+class Car {
+    Engine engine;
+    ...
+}
+
+class Manager extends Employee
+-> Prawidłowa relacja
+
+class Order extends PaymentMethod
+-> Błędna, lepiej:
+class Order {
+    PaymentMethod paymentMethod;
+    ...
+}
+
+class Dog extends Animal
+-> Prawidłowa relacja
+
+class Computer extends Processor
+->Błędna, lepiej
+class Computer {
+    Processor cpu;
+    ...
+}

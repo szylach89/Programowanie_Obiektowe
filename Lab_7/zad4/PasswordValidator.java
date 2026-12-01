@@ -1,6 +1,6 @@
 package zad4;
 
-public class PasswordValidator {
+public class PasswordValidator implements Validatable{
 
     private class ValidationResult {
         boolean valid;
@@ -11,8 +11,10 @@ public class PasswordValidator {
             this.message = message;
         }
     }
+
+    @Override
+    public void validate() {
+        ValidationResult v = new ValidationResult(true, "Hasło poprawne");
+        System.out.println("Wynik: " + v.valid + ", " + v.message);
+    }
 }
-
-/*
-
- */

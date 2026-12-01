@@ -1,0 +1,10 @@
+Klasa abstrakcyjna:
+- Notification
+
+Interfejs:
+- Loggable
+
+EmailNotification, SmsNotification oraz PushNotification mają relacje IS-A,
+ a Notification jest raczej abstrakcyjny, samego jego nie tworzymy
+
+Loggable jest interfejsem ponieważ wiele rzeczy może go implementować(nie tylko blisko powiązane)
