@@ -15,3 +15,10 @@ public class BankAccount {
         saldo -= amount;
     }
 }
+
+/*
+Użyto 2 różnych typów wyjątków żeby dobrze je skategoryzować
+jeżeli wartość < 0 to to jest nieprawidłowa wartość,
+a gdy wartość > saldo to tej operacji nie możnna wykonać, nie ma wystarzczająców środków na koncie,
+jest to jednak inne niż IllegalArgument ponieważ argument był prawidłowy(wartość > 0)
+ */
